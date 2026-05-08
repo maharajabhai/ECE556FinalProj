@@ -1,0 +1,48 @@
+seed: 1337
+sample_rate: 16000
+clip_seconds: 1.0
+classes:
+  - yes
+  - no
+  - up
+  - down
+  - left
+  - right
+  - stop
+  - go
+  - unknown
+  - silence
+data:
+  hf_name: google/speech_commands
+  hf_config: v0.02
+  train_limit: 4000
+  val_limit: 1000
+  test_limit: 1000
+  silence_fraction: 0.08
+  unknown_fraction: 0.20
+features:
+  n_mfcc: 40
+  n_mels: 64
+  n_fft: 400
+  hop_length: 160
+model:
+  agents: [mfcc, logmel, delta_mfcc]
+  exits: 3
+  hidden_channels: 32
+student:
+  view: logmel
+  channels: 24
+training:
+  batch_size: 64
+  epochs: 5
+  lr: 0.001
+  num_workers: 2
+distillation:
+  temperature: 3.0
+  lambda_kd: 0.7
+  method: confidence_weighted
+policy:
+  confidence_threshold: 0.85
+  alpha_latency: 0.02
+  beta_compute: 0.01
+

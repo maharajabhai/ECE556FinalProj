@@ -1,0 +1,8 @@
+epoch=1 train_loss=2.1521 train_self_kd=0.1124 val_acc=0.3815
+saved outputs/checkpoints/agents_self_distill.pt
+epoch=2 train_loss=2.0081 train_self_kd=0.2131 val_acc=0.4602
+saved outputs/checkpoints/agents_self_distill.pt
+epoch=3 train_loss=1.9421 train_self_kd=0.3961 val_acc=0.7417
+saved outputs/checkpoints/agents_self_distill.pt
+epoch=4 train_loss=1.9169 train_self_kd=0.6052 val_acc=0.6491
+epoch=5 train_loss=1.9132 train_self_kd=0.8087 val_acc=0.6907

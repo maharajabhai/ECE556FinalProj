@@ -1,0 +1,2 @@
+method,accuracy,student_channels,params,model_size_mb,latency_ms_cpu_proxy
+student_ce_ch48,0.8342592592592593,48,149674,0.5878028869628906,3.2554769999114797

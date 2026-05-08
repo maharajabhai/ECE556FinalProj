@@ -1,0 +1,21 @@
+{
+  "classes": [
+    "yes",
+    "no",
+    "up",
+    "down",
+    "left",
+    "right",
+    "stop",
+    "go",
+    "unknown",
+    "silence"
+  ],
+  "input": "1 x 1 x 64 x 101 normalized log-mel spectrogram",
+  "sample_rate": 16000,
+  "clip_seconds": 1.0,
+  "n_fft": 400,
+  "hop_length": 160,
+  "n_mels": 64,
+  "preprocessing": "power mel spectrogram -> amplitude_to_db(stype='power') -> per-clip mean/std normalization"
+}

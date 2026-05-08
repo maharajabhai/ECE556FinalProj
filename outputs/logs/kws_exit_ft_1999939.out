@@ -1,0 +1,9 @@
+epoch=1 train_loss=1.6499 val_exit1=0.2593 val_exit2=0.5213 val_final=0.8472
+saved outputs/checkpoints/agents_early_exit_finetuned.pt
+epoch=2 train_loss=1.6060 val_exit1=0.2593 val_exit2=0.5472 val_final=0.8472
+saved outputs/checkpoints/agents_early_exit_finetuned.pt
+epoch=3 train_loss=1.5741 val_exit1=0.2593 val_exit2=0.6037 val_final=0.8472
+saved outputs/checkpoints/agents_early_exit_finetuned.pt
+epoch=4 train_loss=1.5503 val_exit1=0.2593 val_exit2=0.5926 val_final=0.8472
+epoch=5 train_loss=1.5305 val_exit1=0.2593 val_exit2=0.6278 val_final=0.8472
+saved outputs/checkpoints/agents_early_exit_finetuned.pt

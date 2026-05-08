@@ -1,0 +1,27 @@
+/home/bluitel/miniconda3/envs/marl-audio/lib/python3.10/site-packages/torch/cuda/__init__.py:180: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 12080). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+Traceback (most recent call last):
+  File "/home/bluitel/miniconda3/envs/marl-audio/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/bluitel/miniconda3/envs/marl-audio/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/bluitel/ECE556FinalProj/project/src/training/train_agents.py", line 66, in <module>
+    main()
+  File "/home/bluitel/ECE556FinalProj/project/src/training/train_agents.py", line 49, in main
+    model = MultiAgentSystem(num_classes=len(CLASS_NAMES)).to(args.device)
+  File "/home/bluitel/miniconda3/envs/marl-audio/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1384, in to
+    return self._apply(convert)
+  File "/home/bluitel/miniconda3/envs/marl-audio/lib/python3.10/site-packages/torch/nn/modules/module.py", line 934, in _apply
+    module._apply(fn)
+  File "/home/bluitel/miniconda3/envs/marl-audio/lib/python3.10/site-packages/torch/nn/modules/module.py", line 934, in _apply
+    module._apply(fn)
+  File "/home/bluitel/miniconda3/envs/marl-audio/lib/python3.10/site-packages/torch/nn/modules/module.py", line 934, in _apply
+    module._apply(fn)
+  [Previous line repeated 3 more times]
+  File "/home/bluitel/miniconda3/envs/marl-audio/lib/python3.10/site-packages/torch/nn/modules/module.py", line 965, in _apply
+    param_applied = fn(param)
+  File "/home/bluitel/miniconda3/envs/marl-audio/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1370, in convert
+    return t.to(
+  File "/home/bluitel/miniconda3/envs/marl-audio/lib/python3.10/site-packages/torch/cuda/__init__.py", line 478, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: The NVIDIA driver on your system is too old (found version 12080). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver.

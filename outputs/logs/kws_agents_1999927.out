@@ -1,0 +1,9 @@
+epoch=1 train_loss=2.0995 val_acc=0.3139
+saved outputs/checkpoints/agents.pt
+epoch=2 train_loss=1.9074 val_acc=0.5250
+saved outputs/checkpoints/agents.pt
+epoch=3 train_loss=1.7534 val_acc=0.6194
+saved outputs/checkpoints/agents.pt
+epoch=4 train_loss=1.6307 val_acc=0.6009
+epoch=5 train_loss=1.5351 val_acc=0.8519
+saved outputs/checkpoints/agents.pt

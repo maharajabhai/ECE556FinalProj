@@ -1,0 +1,9 @@
+torch
+torchaudio
+datasets
+evaluate
+numpy
+pandas
+matplotlib
+scikit-learn
+
