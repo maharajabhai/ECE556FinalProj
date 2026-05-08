@@ -41,17 +41,3 @@ Create a plain SwiftUI iOS app and drag `StudentKWS.mlpackage` into the project.
 
 After inference, apply softmax to the ten logits and show the highest class and confidence.
 
-## Demo Shortcut
-
-For a final video, use a large label and confidence readout with a single record button. Say one keyword per recording window, wait for the label to update, then repeat. Use the known commands above; unrelated words should usually map to `unknown`.
-
-## Faster Backup Demo
-
-If the native iOS preprocessing takes too long to finish, the repo already has a working microphone demo on a laptop:
-
-```bash
-cd /home/bluitel/ECE556FinalProj/project
-python -m src.demo_keyword --mic --loop
-```
-
-That is not phone deployment, but it is a useful fallback for validating the model behavior before wiring the Swift preprocessing.
